@@ -1,0 +1,27 @@
+{
+  "name": "cypress-test-observability",
+  "version": "1.0.0",
+  "description": "Turning Cypress tests into observable, measurable user journeys.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node demo-app/server.js",
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "test:observability": "node scripts/run.js",
+    "observability:report": "node utils/reportGenerator.js",
+    "dashboard": "http-server dashboard -p 8080 -c-1",
+    "demo": "start npm start && npm run test:observability && npm run observability:report && npm run dashboard"
+  },
+  "keywords": [
+    "cypress",
+    "observability",
+    "testing"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^13.0.0",
+    "express": "^4.18.2",
+    "http-server": "^14.1.1"
+  }
+}

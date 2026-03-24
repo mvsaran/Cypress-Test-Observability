@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Visit",
+    "avgDuration": 283,
+    "stability": 100,
+    "passes": 6,
+    "fails": 0
+  },
+  {
+    "name": "Search",
+    "avgDuration": 252,
+    "stability": 100,
+    "passes": 6,
+    "fails": 0
+  },
+  {
+    "name": "Product",
+    "avgDuration": 2485,
+    "stability": 100,
+    "passes": 6,
+    "fails": 0
+  },
+  {
+    "name": "Cart",
+    "avgDuration": 97,
+    "stability": 100,
+    "passes": 6,
+    "fails": 0
+  },
+  {
+    "name": "Checkout",
+    "avgDuration": 864,
+    "stability": 100,
+    "passes": 6,
+    "fails": 0
+  }
+]

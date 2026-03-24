@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo E-commerce App</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        .hidden { display: none; }
+        .container { max-width: 600px; margin: 0 auto; border: 1px solid #ccc; padding: 20px; border-radius: 8px;}
+        .product { margin-top: 20px; padding: 10px; border: 1px dashed #aaa; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <div class="container" id="app">
+        <h1>Cool Shop</h1>
+        <div id="home-view">
+            <input type="text" data-testid="search" id="search-input" placeholder="Search..." />
+            <button id="search-btn">Go</button>
+            <div id="loading" class="hidden">Loading products...</div>
+            <div id="products-list"></div>
+        </div>
+
+        <div id="product-view" class="hidden">
+            <h2>Product Details</h2>
+            <div id="product-detail-name"></div>
+            <button data-testid="add-cart" id="add-cart-btn">Add to Cart</button>
+            <button id="back-home-btn">Back</button>
+        </div>
+
+        <div id="cart-view" class="hidden">
+            <h2>Cart</h2>
+            <p>1 x Running Shoes</p>
+            <button data-testid="checkout" id="checkout-btn">Checkout</button>
+        </div>
+        
+        <div id="checkout-result" class="hidden">
+            <h2>Checkout Result</h2>
+            <div id="result-message"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
